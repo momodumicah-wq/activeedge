@@ -1,0 +1,147 @@
+ /* CSS Variables for Branding */
+ :root {
+     --primary-color: #007bff;
+     /* Active Edge Blue */
+     --accent-color: #0048ff;
+     /* Orange for emphasis */
+     --background-color: #f8f9fa;
+     --text-color: #333;
+     --form-bg: rgba(255, 255, 255, 0.589);
+     --border-color: #dee2e6;
+     --font-family: 'Arial', sans-serif;
+ }
+
+ .navbar {
+     background: rgb(12, 24, 76);
+     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+     padding-right: 15px;
+     padding-left: 15px;
+     margin-bottom: 25px;
+ }
+
+ .navdiv {
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+ }
+
+ .logo a {
+     font-size: 45px;
+     font-weight: 750;
+     color: white;
+     text-decoration: none;
+     font-style: italic;
+ }
+
+ .logo a:hover {
+     color: rgb(232, 32, 78);
+     transition: 0.5s ease-in-out;
+ }
+
+ body {
+     font-family: var(--font-family);
+     margin: 0;
+     padding: 0;
+     background-color: var(--background-color);
+     color: var(--text-color);
+     background-color: rgba(208, 204, 204, 0.718);
+ }
+
+ /* Header Styling */
+
+
+ /* Main Form Container */
+ .container {
+     max-width: 75%;
+     margin: 50px auto;
+     padding: 30px;
+     background-color: var(--form-bg);
+     box-shadow: 5px 5px 5px -1px rgba(10, 99, 169, 0.16), -7px -7px 5px -1px rgba(255, 255, 255, 0.7);
+     border-radius: 10px;
+ }
+
+ /* Section Styling */
+ .form-section {
+     margin-bottom: 30px;
+     padding: 20px;
+     border: 1px solid var(--border-color);
+     border-radius: 6px;
+     background-color: #ffffff;
+ }
+
+ .form-section h2 {
+     color: var(--primary-color);
+     border-bottom: 2px solid var(--accent-color);
+     padding-bottom: 8px;
+     margin-top: 0;
+     margin-bottom: 15px;
+     font-size: 1.5em;
+ }
+
+ /* Form Grid and Elements */
+ .form-group {
+     margin-bottom: 15px;
+ }
+
+ label {
+     display: block;
+     margin-bottom: 5px;
+     font-weight: bold;
+     color: var(--text-color);
+ }
+
+ input[type="text"],
+ input[type="email"],
+ input[type="number"],
+ textarea,
+ select {
+     width: 100%;
+     padding: 10px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     box-sizing: border-box;
+     /* Important for padding */
+     font-size: 1em;
+ }
+
+ textarea {
+     resize: vertical;
+ }
+
+ /* Submit Button */
+ .submit-btn {
+     display: block;
+     width: 100%;
+     padding: 15px;
+     background-color: var(--accent-color);
+     color: rgb(113, 18, 18);
+     border: none;
+     border-radius: 4px;
+     font-size: 1.2em;
+     font-weight: bold;
+     cursor: pointer;
+     transition: background-color 0.3s;
+ }
+
+ .submit-btn:hover {
+     background: rgb(12, 24, 76);
+ }
+
+ /* Grid for side-by-side fields */
+ .grid-2 {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 20px;
+ }
+
+ @media (max-width: 600px) {
+     .grid-2 {
+         grid-template-columns: 1fr;
+         /* Stack columns on small screens */
+     }
+
+     .container {
+         margin: 20px;
+         padding: 20px;
+     }
+ }

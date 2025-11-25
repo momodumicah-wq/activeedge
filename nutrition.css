@@ -1,0 +1,220 @@
+body {
+    margin: 0px;
+    padding: 2px;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: rgba(208, 204, 204, 0.718);
+    ;
+}
+
+.navbar {
+    background: rgb(12, 24, 76);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+.navdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo a {
+    font-size: 45px;
+    font-weight: 750;
+    color: white;
+    text-decoration: none;
+    font-style: italic;
+}
+
+.logo a:hover {
+    color: rgb(120, 114, 128);
+    transition: 0.5s ease-in-out;
+}
+
+li {
+    list-style: none;
+    display: inline-block;
+}
+
+li a {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 25px;
+    text-decoration: none;
+    font-style: italic;
+    font-display: swap;
+}
+
+li a:hover {
+    color: rgb(255, 0, 60);
+    transition: 0.5s ease-in-out;
+}
+
+button {
+    background-color: white;
+    margin-left: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 90px;
+}
+
+button a {
+    color: black;
+    font-weight: bold;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.head {
+    background-color: rgb(190, 190, 246);
+    margin-top: -10px;
+}
+
+
+.text {
+    background: rgb(179, 188, 197);
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.text1 {
+    background: rgb(161, 196, 231);
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+
+.text2 {
+    background: rgb(130, 182, 234);
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.text3 {
+    background: rgb(112, 174, 236);
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+.text4 {
+    background: rgb(75, 143, 210);
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+
+
+.batch1 {
+    display: inline-block;
+    border: 2px outset rgb(83, 95, 148);
+    margin: 5px;
+    width: 30vw;
+    margin-top: 10px;
+    margin-left: 22px;
+    border-radius: 1rem;
+    background: transparent;
+    backdrop-filter: blur(10px);
+    box-shadow: 5px 5px 5px -1px rgba(4, 51, 86, 0.671), -7px -7px 5px -1px rgba(67, 91, 187, 0.31);
+    outline: none;
+    border: none;
+
+}
+
+.batch1 .description {
+    padding: 10px;
+    text-align: center;
+}
+
+.batch1:hover {
+    border: 2px solid rgb(26, 13, 91);
+    transition: 2s ease-in-out;
+    ;
+}
+
+.batch2 {
+    display: inline-block;
+    border: 2px outset rgb(12, 31, 116);
+    margin: 5px;
+    width: 30vw;
+    margin-top: 30px;
+    margin-left: 22px;
+    border-radius: 1rem;
+    background: transparent;
+    backdrop-filter: blur(10px);
+    box-shadow: 5px 5px 5px -1px rgba(4, 51, 86, 0.671), -7px -7px 5px -1px rgba(67, 91, 187, 0.31);
+    outline: none;
+    border: none;
+}
+
+.batch2 .description {
+    padding: 10px;
+    text-align: center;
+}
+
+.batch2:hover {
+    border: 2px solid rgb(26, 13, 91);
+    transition: 2s ease-in-out;
+    ;
+}
+
+.batch1 img {
+    width: 100%;
+    height: 350px;
+    border-radius: 1rem;
+}
+
+.batch2 img {
+    width: 100%;
+    height: 350px;
+    border-radius: 1rem;
+}
+
+.text6 {
+    background: rgb(88, 93, 189);
+    padding-bottom: 5px;
+    padding-top: 5px;
+    margin-top: -25px;
+}
+
+.footer-container {
+    background-color: rgb(153, 153, 175);
+    padding-bottom: 3.5rem;
+}
+
+.footer {
+    width: 80%;
+    height: 43vh;
+    background-color: rgb(153, 153, 175);
+    color: black;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0 auto;
+    margin-top: 10px;
+}
+
+.footer-header {
+    display: flex;
+    flex-direction: column;
+    margin-right: 10rem;
+}
+
+.footer-header h2 {
+    margin-bottom: 1.5rem;
+    text-decoration: underline;
+}
+
+.footer-header a {
+    color: #000;
+    text-decoration: none;
+    margin-bottom: 1rem;
+}
+
+.footer-header a:hover {
+    color: blue;
+    transition: 0.2s ease-in-out;
+}

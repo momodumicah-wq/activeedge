@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book & Intake Form | Active Edge</title>
+    <link rel="stylesheet" href="booking.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="navdiv">
+                <div class="logo"><a href="home.html">ACTIVE EDGE</a></div>
+                <ul>
+
+
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <form>
+
+            <div class="form-section">
+                <h2>1. Contact Details & Session</h2>
+                <p style="color: #666;">Please provide your basic contact information.</p>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" minlength="5" maxlength="20" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" minlength="10" maxlength="50" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="session-type">Whats your goal</label>
+                    <select id="session-type" name="session-type" required>
+                        <option value="" disabled selected>Goals...</option>
+                        <option value="pt-initial">Bodybuilding</option>
+                        <option value="group-hiit">Powerlifting</option>
+                        <option value="group-yoga">strenght training</option>
+                        <option value="pt-initial">weightloss</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>2. Physical & Health Profile</h2>
+                <p style="color: #666;">This information helps us create a safe and effective plan.</p>
+
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label for="age">Age (Years)</label>
+                        <input type="number" id="age" name="age" min="16" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender" required>
+                            <option value="" disabled selected>Select...</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="non-binary">Cat</option>
+                            <option value="prefer-not-say">Dog</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label for="height">Height</label>
+                        <input type="text" id="height" name="height" placeholder="e.g., 175 cm" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="weight">Weight</label>
+                        <input type="text" id="weight" name="weight" placeholder="e.g., 75 kg" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="medical">Existing Medical Conditions / Injuries</label>
+                    <textarea id="medical" name="medical" rows="3"
+                        placeholder="List any relevant conditions (e.g., Asthma, knee pain, hypertension). If none, write 'None'."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="dietary">Dietary Restrictions / Allergies</label>
+                    <textarea id="dietary" name="dietary" rows="3"
+                        placeholder="List any allergies or restrictions (e.g., Gluten-free, Peanut allergy, Vegan). If none, write 'None'."></textarea>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h2>3. Payment Method</h2>
+
+                <div class="form-group">
+                    <label for="payment-method">Payment Preference</label>
+                    <select id="payment-method" name="payment-method" required>
+                        <option value="" disabled selected>Select Method...</option>
+                        <option value="credit-card">Credit/Debit Card</option>
+                        <option value="paypal">PayPal</option>
+                        <option value="in-person">Pay In Person </option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="card-details">Card Details Placeholder</label>
+                    <input type="text" id="card-details" name="card-details" placeholder="">
+
+                </div>
+            </div>
+            <div class="submit-btn">
+                <a href="coverpage.html"></a>
+                <button type="submit" class="submit-btn">
+                    Confirm Booking & Proceed to Payment
+                </button>
+            </div>
+        </form>
+
+    </div>
+
+</body>
+
+</html>
